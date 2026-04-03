@@ -1,0 +1,46 @@
+
+# Environment
+.env
+*.env
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Data
+data/uploads/*
+data/processed/*
+data/vector_db/*
+!data/.gitkeep
+*.csv
+*.xlsx
+*.pdf
+
+# Database
+*.db
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Logs
+logs/
+*.log
+
+# Docker
+docker-compose.override.yml
